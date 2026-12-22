@@ -17,3 +17,4 @@ export async function catchException(): Promise<string | undefined> {
         return err.message;
     }
 }
+
